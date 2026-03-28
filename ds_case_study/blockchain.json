@@ -1,0 +1,13 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2024-01-01T00:00:00Z",
+    "sender": "GENESIS",
+    "receiver": "GENESIS",
+    "amount": 0.0,
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce": "genesis",
+    "status": "COMMITTED",
+    "hash": "bf267d1aa4d95aa461b06036798c95d0db5803a3a3bc1aa67d53a9a762778b6d"
+  }
+]
